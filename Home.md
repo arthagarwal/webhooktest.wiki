@@ -1,1 +1,1 @@
-welcome to wiki
+welcome to wiki page test
